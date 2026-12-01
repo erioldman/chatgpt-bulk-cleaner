@@ -18,7 +18,7 @@ A Chrome extension (Manifest V3) that adds checkboxes to the ChatGPT sidebar so 
 ## Structure
 
 ```
-chatpgpt-bulk-cleaner/
+chatgpt-bulk-cleaner/
 ├── manifest.json   # Extension manifest (MV3): name, version, icons, content-script matches
 ├── content.js      # Checkbox injection, floating panel, and bulk-delete API calls
 ├── icon*.png       # 16/48/128 px icons (extensions page + store listing)
