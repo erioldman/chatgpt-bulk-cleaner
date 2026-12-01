@@ -1,8 +1,13 @@
 {
   "manifest_version": 3,
   "name": "ChatGPT Bulk Delete",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Adds checkboxes to the ChatGPT sidebar and a button to delete selected chats.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
   "content_scripts": [
     {
       "matches": ["https://chatgpt.com/*", "https://chat.openai.com/*"],
