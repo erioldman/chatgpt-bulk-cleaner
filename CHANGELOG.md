@@ -4,6 +4,12 @@ All notable changes to this ChatGPT bulk-delete extension will be documented in 
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- Published on the Chrome Web Store ([listing](https://chromewebstore.google.com/detail/chatgpt-bulk-delete/dkjdbcnococaegkkemapbipcclboghak)); README now links the listing with a one-click store install option.
+
 ## [0.1.0] - 2026-12-01
 
 ### Added

@@ -1,6 +1,6 @@
 # ChatGPT Bulk Delete
 
-A Chrome extension (Manifest V3) that adds checkboxes to the ChatGPT sidebar so you can delete multiple chats at once.
+A Chrome extension (Manifest V3) that adds checkboxes to the ChatGPT sidebar so you can delete multiple chats at once. Available on the [Chrome Web Store](https://chromewebstore.google.com/detail/chatgpt-bulk-delete/dkjdbcnococaegkkemapbipcclboghak).
 
 ## How it works
 
@@ -8,7 +8,11 @@ A Chrome extension (Manifest V3) that adds checkboxes to the ChatGPT sidebar so 
 - A floating panel (bottom-left, above the profile area) shows **Select all visible**, **Clear**, a selection counter, and a **Delete selected** button. Drag it anywhere — the position is remembered.
 - Deletion calls ChatGPT's own backend endpoint (`DELETE /backend-api/conversation/id/{id}`) with your session token — the same request the UI's Delete menu sends, just in bulk, with a 500 ms gap between requests to stay under rate limits.
 
-## Install (Chrome / Edge / Brave)
+## Install
+
+**From the [Chrome Web Store](https://chromewebstore.google.com/detail/chatgpt-bulk-delete/dkjdbcnococaegkkemapbipcclboghak)** (recommended): click **Add to Chrome** and you're done.
+
+**From source (Chrome / Edge / Brave):**
 
 1. Open `chrome://extensions`
 2. Enable **Developer mode** (top right)
