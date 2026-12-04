@@ -2,6 +2,8 @@
 
 A Chrome extension (Manifest V3) that adds checkboxes to the ChatGPT sidebar so you can delete multiple chats at once. Available on the [Chrome Web Store](https://chromewebstore.google.com/detail/chatgpt-bulk-delete/dkjdbcnococaegkkemapbipcclboghak).
 
+![Checked chats in the ChatGPT sidebar with the floating selection panel open](screenshot.png)
+
 ## How it works
 
 - A checkbox appears next to every conversation in the sidebar. The checkbox is appended inside the chat link (absolutely positioned, with `appearance: auto !important` to defeat ChatGPT's CSS reset that hides native checkboxes) and clicking it never opens the chat.
@@ -26,6 +28,7 @@ chatgpt-bulk-cleaner/
 ├── manifest.json   # Extension manifest (MV3): name, version, icons, content-script matches
 ├── content.js      # Checkbox injection, floating panel, and bulk-delete API calls
 ├── icon*.png       # 16/48/128 px icons (extensions page + store listing)
+├── screenshot.png  # Extension in action, embedded above
 ├── CHANGELOG.md    # Keep a Changelog history
 └── README.md       # This file
 ```

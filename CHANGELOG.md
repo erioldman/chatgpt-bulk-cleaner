@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - Published on the Chrome Web Store ([listing](https://chromewebstore.google.com/detail/chatgpt-bulk-delete/dkjdbcnococaegkkemapbipcclboghak)); README now links the listing with a one-click store install option.
+- Extension screenshot (`screenshot.png`) embedded at the top of the README.
 
 ## [0.1.0] - 2026-12-01
 
